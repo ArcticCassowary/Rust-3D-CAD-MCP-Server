@@ -23,4 +23,4 @@
 ## Downloads & Releases
 
 To get started with the latest version, download pre-compiled binaries and check out the release notes on the [Releases Page](../../releases).
-                                       
+                                        
